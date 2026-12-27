@@ -26,6 +26,8 @@ Some faults hide inside normal ranges: every sensor looks fine, but the relation
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Pump Watch](https://github.com/sagar-ai-dev/pump-watch) ([live demo](https://sagar-ai-dev.github.io/pump-watch/)) | Finds faults in real pump sensor data and names the sensors that changed; caught 15 of 20 faults in held-out recordings. AI assistants can investigate through MCP | FastAPI, MCP, Docker, CI/CD |
+| [Doc QA](https://github.com/sagar-ai-dev/doc-qa) | Answers questions in Italian or English from your documents and shows the source passage | RAG, FastAPI, Docker |
 | [Continual learning for medical imaging](https://github.com/sagar-ai-dev/Medical-Imaging-Continual-Learning-Pipeline) | A MobileNetV3 student learns chest X-rays without forgetting retinal OCT, via knowledge distillation | PyTorch |
 | [Time-series foundation models](https://github.com/sagar-ai-dev/DL_Project_Time-series_Foundation_Models) | MOMENT vs Informer vs PatchTST for anomaly detection (ECL, ETTh1, Weather) | Transformers |
 | [2D-to-3D human pose estimation](https://github.com/sagar-ai-dev/2D-3D_CV_DL_Projject) | 15 keypoints per frame from video, lifted to 3D and visualised | OpenCV DNN |
@@ -39,7 +41,7 @@ Some faults hide inside normal ranges: every sensor looks fine, but the relation
 
 - **Machine learning:** Python · PyTorch · TensorFlow / Keras · scikit-learn · SHAP · causal discovery (PCMCI, GES, CAM-UV)
 - **Data:** NumPy · pandas · Matplotlib · statistical testing
-- **Engineering:** FastAPI · Flask · REST APIs · PostgreSQL · Docker · Git · Linux
+- **Engineering:** FastAPI · Flask · REST APIs · PostgreSQL · Docker · GitHub Actions · MCP · Git · Linux
 - **Web:** JavaScript · React · WordPress / PHP
 
 ---
